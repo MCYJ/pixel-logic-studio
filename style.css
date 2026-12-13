@@ -48,7 +48,7 @@ nav a { font-size: .92rem; }
 .board td.on { background: var(--accent); }
 .board-card figcaption { margin-top: 1rem; font-size: .88rem; color: var(--muted); }
 .features { border-top: 1px solid var(--rule); padding-block: 2.5rem 3.5rem; }
-.features ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 0; margin: 0; list-style: none; }
+.features ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; padding: 0; margin: 0; list-style: none; }
 .features h2 { font-size: 1.1rem; margin: 0 0 .42rem; }
 .features p { color: var(--muted); margin: 0; }
 .document { max-width: 43rem; margin: 0 auto; padding-block: 4rem 5rem; }
